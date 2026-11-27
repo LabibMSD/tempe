@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Tempe Forecast · FTS Cheng</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard"><span class="brand-mark">T</span><span>Tempe<span class="brand-light"></span><small>TOKO PAK HIDAYAT</small></span></a>
+      <div class="nav-caption">MENU UTAMA</div>
+      <nav id="navigation">
+        <a href="#dashboard" data-page="dashboard"><span>◫</span>Dashboard</a>
+        <a href="#data" data-page="data"><span>▤</span>Data penjualan</a>
+        <a href="#import" data-page="import"><span>⇧</span>Import data</a>
+        <a href="#forecast" data-page="forecast"><span>⌁</span>Peramalan</a>
+        <a href="#history" data-page="history"><span>◷</span>Histori peramalan</a>
+        <a href="#evaluation" data-page="evaluation"><span>▥</span>Evaluasi akurasi</a>
+        <a href="#design" data-page="design"><span>⌘</span>Perancangan sistem</a>
+      </nav>
+      <div class="sidebar-foot"><span class="live-dot"></span> Database SQLite aktif <small>Data tersimpan di komputer ini</small></div>
+    </aside>
+    <main>
+      <header class="topbar"><div><span class="eyebrow">TOKO PAK HIDAYAT</span><h1 id="page-title">Dashboard</h1></div><div class="topbar-right"><span class="status-pill"><span class="live-dot"></span> Sistem siap</span><span class="avatar">PH</span></div></header>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section id="page-dashboard" class="page"></section>
+      <section id="page-data" class="page" hidden></section>
+      <section id="page-import" class="page" hidden></section>
+      <section id="page-forecast" class="page" hidden></section>
+      <section id="page-history" class="page" hidden></section>
+      <section id="page-evaluation" class="page" hidden></section>
+      <section id="page-design" class="page" hidden></section>
+      <footer>Peramalan Penjualan Tempe <span>·</span> Fuzzy Time Series Cheng <span>·</span> SQLite</footer>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
